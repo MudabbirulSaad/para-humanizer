@@ -7,9 +7,7 @@ name = "para-humanizer"
 dynamic = ["version"]
 description = "Advanced text paraphrasing with human-like qualities"
 readme = "README.md"
-authors = [
-    {name = "Para-Humanizer Team", email = "mudabbirulsaad@gmail.com"},
-]
+authors = [{name = "Para-Humanizer Team"}]
 license = {text = "MIT"}
 classifiers = [
     "Development Status :: 4 - Beta",

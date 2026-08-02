@@ -51,7 +51,6 @@ setup(
     long_description=long_description,
     long_description_content_type="text/markdown",
     author="Para-Humanizer Team",
-    author_email="mudabbirulsaad@gmail.com",
     url="https://github.com/mudabbirulsaad/para-humanizer",
     packages=find_packages(),
     install_requires=install_requires,
